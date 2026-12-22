@@ -15,6 +15,17 @@
     </header>
 
     <section class="card">
+      <h2>Pengurai Tugas Cerdas (AI)</h2>
+      <p class="hint">Ketik satu kalimat bebas, AI menyusunnya menjadi draf tugas. Draf tetap bisa kamu edit sebelum disimpan.</p>
+      <div class="form-group">
+        <label>Teks Bebas</label>
+        <textarea id="aiInput" placeholder="Contoh: besok jam 9 kirim laporan ke dosen, penting banget jangan telat"></textarea>
+      </div>
+      <button id="aiParseBtn" onclick="aiParseTask()">Buat Draf dengan AI</button>
+      <p id="aiMsg" class="msg"></p>
+    </section>
+
+    <section class="card">
       <h2>Tugas Saya</h2>
       <div class="form-group">
         <label>Judul Tugas</label>
@@ -24,11 +35,25 @@
         <label>Deskripsi</label>
         <textarea id="taskDesc" placeholder="Deskripsi"></textarea>
       </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Prioritas</label>
+          <select id="taskPriority">
+            <option value="tinggi">Tinggi</option>
+            <option value="sedang" selected>Sedang</option>
+            <option value="rendah">Rendah</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tanggal Jatuh Tempo</label>
+          <input type="date" id="taskDueDate" />
+        </div>
+      </div>
       <button onclick="createTask()">Buat Tugas</button>
       <p id="taskMsg" class="msg"></p>
       <table id="taskTable">
         <thead>
-          <tr><th>Judul</th><th>Deskripsi</th><th>Status</th><th>Aksi</th></tr>
+          <tr><th>Judul</th><th>Deskripsi</th><th>Prioritas</th><th>Jatuh Tempo</th><th>Status</th><th>Aksi</th></tr>
         </thead>
         <tbody></tbody>
       </table>

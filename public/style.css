@@ -21,3 +21,15 @@ th { background: #f1f5f9; }
 .btn-danger { background: #dc2626; }
 .btn-danger:hover { background: #b91c1c; }
 .btn-primary { background: #2563eb; }
+
+/* ===== Fitur AI: Pengurai Tugas Cerdas ===== */
+.hint { color: #64748b; font-size: 13px; margin-bottom: 10px; }
+.form-row { display: flex; gap: 12px; }
+.form-row .form-group { flex: 1; }
+#aiParseBtn { width: 100%; }
+#aiParseBtn:disabled { background: #94a3b8; cursor: not-allowed; }
+.msg.warning { color: #d97706; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; color: #fff; }
+.badge-tinggi { background: #dc2626; }
+.badge-sedang { background: #d97706; }
+.badge-rendah { background: #16a34a; }

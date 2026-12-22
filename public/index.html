@@ -3,61 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Task Manager - JWT Auth</title>
+  <title>Task Manager - Masuk</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="container">
     <header>
       <h1>Task Manager</h1>
-      <div class="user-info" id="userInfo"></div>
-      <button id="logoutBtn" style="display:none">Logout</button>
     </header>
 
-    <nav>
-      <button onclick="showSection('auth')">Login / Register</button>
-      <button onclick="showSection('tasks')" id="navTasks" style="display:none">Tugas Saya</button>
-    </nav>
-
-    <section id="auth" class="section active">
-      <div class="card">
-        <h2>Masuk / Daftar</h2>
-        <div class="form-group">
-          <label>Username</label>
-          <input type="text" id="authUsername" placeholder="Username" />
-        </div>
-        <div class="form-group">
-          <label>Password</label>
-          <input type="password" id="authPassword" placeholder="Password" />
-        </div>
-        <button onclick="register()">Daftar</button>
-        <button onclick="login()" style="margin-left:8px">Masuk</button>
-        <p id="authMsg" class="msg"></p>
+    <section class="card">
+      <h2>Masuk / Daftar</h2>
+      <p class="hint">Halaman ini akan dialihkan otomatis ke Dashboard jika kamu sudah login.</p>
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="authUsername" placeholder="Username" />
       </div>
-    </section>
-
-    <section id="tasks" class="section">
-      <div class="card">
-        <h2>Tugas Saya</h2>
-        <div class="form-group">
-          <label>Judul Tugas</label>
-          <input type="text" id="taskTitle" placeholder="Judul tugas" />
-        </div>
-        <div class="form-group">
-          <label>Deskripsi</label>
-          <textarea id="taskDesc" placeholder="Deskripsi"></textarea>
-        </div>
-        <button onclick="createTask()">Buat Tugas</button>
-        <p id="taskMsg" class="msg"></p>
-        <table id="taskTable">
-          <thead>
-            <tr><th>Judul</th><th>Deskripsi</th><th>Status</th><th>Aksi</th></tr>
-          </thead>
-          <tbody></tbody>
-        </table>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="authPassword" placeholder="Password" />
       </div>
+      <button onclick="register()">Daftar</button>
+      <button onclick="login()" style="margin-left:8px">Masuk</button>
+      <p id="authMsg" class="msg"></p>
     </section>
-
   </div>
 
   <script src="app.js"></script>

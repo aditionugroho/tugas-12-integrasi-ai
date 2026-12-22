@@ -1,8 +1,10 @@
+require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const path = require("path");
 const authRoutes = require("./routes/auth");
 const taskRoutes = require("./routes/tasks");
+const aiRoutes = require("./routes/ai");
 const { authenticateToken } = require("./middleware/auth");
 
 const app = express();
@@ -14,6 +16,7 @@ app.use(express.static(path.join(__dirname, "public")));
 
 app.use("/api/auth", authRoutes);
 app.use("/api/tasks", taskRoutes);
+app.use("/api/ai", aiRoutes);
 
 app.get("/api/me", authenticateToken, (req, res) => {
   res.json({ user: req.user });
