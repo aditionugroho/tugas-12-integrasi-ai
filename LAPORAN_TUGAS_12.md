@@ -103,7 +103,8 @@ Buka `http://localhost:3000` → login → dashboard → ketik kalimat bebas →
 
 ## 6. Link GitHub
 
-`https://github.com/NAMA-USERNAME/nama-repo-tugas-12`
+**Repository GitHub:**
+`https://github.com/aditionugroho/tugas-12-integrasi-ai`
 
 ---
 
